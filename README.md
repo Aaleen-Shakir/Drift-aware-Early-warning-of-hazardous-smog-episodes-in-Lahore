@@ -8,10 +8,11 @@ CS446 machine learning project.
 
 **Team** (each member commits from their own GitHub account)
 
-| Member                        |  Role |
+| Member                     
 |HUZAIFA AHMAD F2024266231
 HARIS FAROOQ F2024266218
-AALEEN SHAKIR F2024266249       | Data engineering lead | scrapers and API collectors, raw data, cleaning notebook |
+AALEEN SHAKIR F2024266249       
+| Role |  | Data engineering lead | scrapers and API collectors, raw data, cleaning notebook |
                                 |  Modelling lead | feature selection, model training and tuning |
                                 | Application lead | EDA and charts, Python backend, frontend, deployment |
 
