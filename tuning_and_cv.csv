@@ -1,0 +1,16 @@
+config,model,best_params,cv_pr_auc_mean,cv_pr_auc_std,cv_folds_used,grid_size
+A0 baseline,LR,{'C': 1},0.521424579945776,0.04908841230496577,2,4
+A1 + weather,LR,{'C': 1},0.4986945399970689,0.032953757555466895,2,4
+A2 + fire and wind,LR,{'C': 1},0.48835430041723593,0.034278494382474656,2,4
+A3 + class weights,LR,{'C': 0.1},0.5696738268510809,0.06728679448454045,2,4
+A4 + SMOTE,LR,{'C': 0.1},0.5272705131835695,0.045007882330713095,2,4
+A0 baseline,RF,"{'max_depth': 8, 'min_samples_leaf': 3}",0.40111575057924237,0.04074450748741104,2,6
+A1 + weather,RF,"{'max_depth': None, 'min_samples_leaf': 3}",0.39831920589218905,0.09021688474356568,2,6
+A2 + fire and wind,RF,"{'max_depth': None, 'min_samples_leaf': 3}",0.4198879954354626,0.043502984499634995,2,6
+A3 + class weights,RF,"{'max_depth': None, 'min_samples_leaf': 10}",0.4222997491903321,0.05826621104389071,2,6
+A4 + SMOTE,RF,"{'max_depth': None, 'min_samples_leaf': 10}",0.27434615923591166,0.07978041928449235,2,6
+A0 baseline,HGB,"{'learning_rate': 0.03, 'max_iter': 100}",0.11601652883798676,0.035410061970781684,2,4
+A1 + weather,HGB,"{'learning_rate': 0.03, 'max_iter': 100}",0.12858959908598322,0.04069132286086365,2,4
+A2 + fire and wind,HGB,"{'learning_rate': 0.03, 'max_iter': 100}",0.28396773982771195,0.11113902200060574,2,4
+A3 + class weights,HGB,"{'learning_rate': 0.03, 'max_iter': 100}",0.17819417067500395,0.11783712217332003,2,4
+A4 + SMOTE,HGB,"{'learning_rate': 0.03, 'max_iter': 100}",0.2116156806429231,0.02117441240175566,2,4

@@ -1,0 +1,7 @@
+from,to,metric,mean_diff,ci_low,ci_high,p_one_sided,n_valid
+A0 baseline,A1 + weather,pr_auc,-0.0023,-0.0635,0.0535,0.531,1000
+A1 + weather,A2 + fire and wind,pr_auc,-0.0018,-0.0095,0.007,0.711,1000
+A2 + fire and wind,A3 + class weights,pr_auc,-0.0289,-0.0667,0.0033,0.96,1000
+A2 + fire and wind,A4 + SMOTE,pr_auc,-0.0251,-0.0605,0.0046,0.938,1000
+A4 + SMOTE,A5 + recalibration,brier,-0.0235,-0.0332,-0.0144,0.0,1000
+A3 + class weights,A5 + recalibration,brier,-0.0271,-0.0378,-0.0174,0.0,1000

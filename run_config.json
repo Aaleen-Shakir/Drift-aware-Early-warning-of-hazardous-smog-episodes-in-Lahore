@@ -1,0 +1,9 @@
+{
+ "threshold_ugm3": 250,
+ "val_start": "2024-07-01",
+ "test_start": "2025-07-01",
+ "cost_fn": 5.0,
+ "cost_fp": 1.0,
+ "headline_model": "LR",
+ "fire_available": true
+}
